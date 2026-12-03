@@ -1,5 +1,11 @@
+import Rating from './components/Rating';
+
 const App = () => {
-  return ( <h1>First React App</h1> );
+  return ( 
+    <div>
+      <Rating />
+    </div> 
+  );
 }
  
 export default App;
